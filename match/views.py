@@ -129,7 +129,7 @@ def search(request):
         Analyze the user input and return ONLY a JSON array of vibes that match.
         Available vibes: {list(all_vibes)}
         Strict instructions:
-        1. Return ONLY a JSON array.
+        1. Return ONLY a JSON array with MAX 2 elements, the best matching vibes most representative.
         2. No explanations or markdown.
         3. If no match, return [].
         """
@@ -142,12 +142,74 @@ def search(request):
         try:
             extracted_tags = json.loads(response['message']['content'])
             if extracted_tags:
-                results = [r for r in data_loader.restaurants if set(extracted_tags) & set(r.get('ai_classification', {}).get('vibes', []))]
+                # Plan A: Tienen que coincidir TODAS las etiquetas
+                #results = [r for r in data_loader.restaurants if set(extracted_tags) & set(r.get('ai_classification', {}).get('vibes', []))]
+                results = [r for r in data_loader.restaurants if set(extracted_tags).issubset(set(r.get('ai_classification', {}).get('vibes', [])))] 
+                if not results:
+                    # Plan B: Si no hubo match perfecto, aflojamos la búsqueda a "al menos una"
+                    results = [r for r in data_loader.restaurants if set(extracted_tags) & set(r.get('ai_classification', {}).get('vibes', []))]      
         except:
             results = []
 
     # Get some common tags for the UI
-    common_tags = ["Urban", "Trendy", "Elegant", "Family-friendly", "Casual"]
+    common_tags = ["Urban", "Trendy", "Elegant", "Panoramic", "Casual"]
+    
+    # Refinement step: use LLM to pick the best matches among the tag-filtered results
+    if query and results:
+        random.shuffle(results)
+        MAX_CANDIDATES = 40
+        CHUNK_SIZE = 20
+        candidates = results[:MAX_CANDIDATES]
+        refined_results = []
+        
+        if 'client' not in locals():
+            client = Client(
+                host=os.environ.get('OLLAMA_HOST', 'https://ollama.com'),
+                headers={'Authorization': 'Bearer ' + os.environ.get('OLLAMA_API_KEY', '')}
+            )
+
+        for i in range(0, len(candidates), CHUNK_SIZE):
+            chunk = candidates[i:i + CHUNK_SIZE]
+            chunk_data = [{
+                "id": r['identifier'],
+                "name": r.get('name', {}).get('en', ''),
+                "summary": r.get('ai_classification', {}).get('summary_short', ''),
+                "vibes": r.get('ai_classification', {}).get('vibes', [])
+            } for r in chunk]
+
+            refine_prompt = f"""
+            The user is looking for: "{query}"
+            From the following restaurants, select and rank the best matches that truly capture the essence of the request.
+            Return ONLY a JSON array of their "id"s in order of relevance.
+            
+            Restaurants:
+            {json.dumps(chunk_data)}
+            """
+            
+            try:
+                response = client.chat(model='gemma3:27b', messages=[
+                    {'role': 'system', 'content': "You are a search refinement assistant. Return ONLY a JSON array of IDs. No markdown, no conversational text."},
+                    {'role': 'user', 'content': refine_prompt}
+                ])
+                content = response['message']['content'].strip()
+                if '```' in content:
+                    content = content.split('```')[1]
+                    if content.startswith('json'): content = content[4:]
+                    content = content.split('```')[0].strip()
+                
+                best_ids = json.loads(content)
+                id_to_res = {r['identifier']: r for r in chunk}
+                for rid in best_ids:
+                    rid_str = str(rid)
+                    if rid_str in id_to_res:
+                        refined_results.append(id_to_res[rid_str])
+            except Exception:
+                continue
+        
+        if refined_results:
+            results = refined_results
+    elif results:
+        random.shuffle(results)
     
     return render(request, 'match/search.html', {
         'results': results[:20],
