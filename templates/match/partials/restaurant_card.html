@@ -1,0 +1,105 @@
+<div class="restaurant-card" id="card-{{ restaurant.identifier }}">
+    <div class="carousel">
+        <div class="carousel-inner">
+            <img src="{{ restaurant.image.url }}" class="carousel-item active" alt="{{ restaurant.name.en }}">
+            {% for photo in restaurant.photo %}
+                <img src="{{ photo.url }}" class="carousel-item" alt="{{ restaurant.name.en }}">
+            {% endfor %}
+        </div>
+        {% if restaurant.photo %}
+            <button class="carousel-btn prev">❮</button>
+            <button class="carousel-btn next">❯</button>
+        {% endif %}
+    </div>
+
+    <div class="card-content">
+        <h2 class="restaurant-name">{{ restaurant.name.en|default:restaurant.name.de }}</h2>
+        <div class="restaurant-address">
+            📍 {{ restaurant.address.streetAddress }}, {{ restaurant.address.postalCode }} {{ restaurant.address.addressLocality }}
+        </div>
+        
+        {% if restaurant.price.en %}
+            <div class="price-tag">{{ restaurant.price.en }}</div>
+        {% endif %}
+
+        <p class="summary">{{ restaurant.ai_classification.summary_short }}</p>
+
+        <div class="vibe-tags">
+            {% for vibe in restaurant.ai_classification.vibes %}
+                <span class="vibe-tag">{{ vibe }}</span>
+            {% endfor %}
+        </div>
+
+        <button class="more-info-btn" onclick="const content = this.nextElementSibling; content.classList.toggle('active'); this.innerText = content.classList.contains('active') ? 'Show Less' : 'Show More Details'">
+            Show More Details
+        </button>
+
+        <div class="more-info-content">
+            {% if restaurant.description.en %}
+                <div class="full-description">
+                    {{ restaurant.description.en|safe }}
+                </div>
+            {% endif %}
+
+            {% if restaurant.detailedInformation.en %}
+                <h4 style="margin: 1rem 0 0.5rem; color: var(--text-primary);">Highlights</h4>
+                <ul>
+                    {% for info in restaurant.detailedInformation.en %}
+                        <li>✨ {{ info }}</li>
+                    {% endfor %}
+                </ul>
+            {% endif %}
+            
+            {% if restaurant.address.telephone or restaurant.address.url %}
+                <h4 style="margin: 1rem 0 0.5rem; color: var(--text-primary);">Contact</h4>
+                <p>
+                    {% if restaurant.address.telephone %}📞 {{ restaurant.address.telephone }}<br>{% endif %}
+                    {% if restaurant.address.url %}<a href="{{ restaurant.address.url }}" target="_blank" style="color: var(--accent);">Visit Website</a>{% endif %}
+                </p>
+            {% endif %}
+        </div>
+
+        {% if show_controls %}
+        <div class="controls" style="margin-top: 1.5rem;">
+            <button class="control-btn dislike {% if current_interaction == 'DISLIKE' %}active{% endif %}" 
+                    hx-post="{% url 'match:interact' %}" 
+                    hx-vals='{"restaurant_id": "{{ restaurant.identifier }}", "type": "DISLIKE"}'
+                    {% if is_modal %}
+                    hx-on::after-request="document.getElementById('modal-container').classList.remove('active'); if(window.location.pathname.includes('dashboard')) window.location.reload();"
+                    {% else %}
+                    hx-target="#restaurant-feed"
+                    {% endif %}
+                    hx-swap="innerHTML transition:true">
+                <span>❌</span>
+                <div class="control-label">Dislike</div>
+            </button>
+            
+            <button class="control-btn neutral"
+                    hx-post="{% url 'match:interact' %}" 
+                    hx-vals='{"restaurant_id": "{{ restaurant.identifier }}", "type": "NEUTRAL"}'
+                    {% if is_modal %}
+                    hx-on::after-request="document.getElementById('modal-container').classList.remove('active')"
+                    {% else %}
+                    hx-target="#restaurant-feed"
+                    {% endif %}
+                    hx-swap="innerHTML transition:true">
+                <span>😐</span>
+                <div class="control-label">Skip</div>
+            </button>
+
+            <button class="control-btn like {% if current_interaction == 'LIKE' %}active{% endif %}"
+                    hx-post="{% url 'match:interact' %}" 
+                    hx-vals='{"restaurant_id": "{{ restaurant.identifier }}", "type": "LIKE"}'
+                    {% if is_modal %}
+                    hx-on::after-request="document.getElementById('modal-container').classList.remove('active'); if(window.location.pathname.includes('dashboard')) window.location.reload();"
+                    {% else %}
+                    hx-target="#restaurant-feed"
+                    {% endif %}
+                    hx-swap="innerHTML transition:true">
+                <span>❤️</span>
+                <div class="control-label">Like</div>
+            </button>
+        </div>
+        {% endif %}
+    </div>
+</div>

@@ -1,0 +1,320 @@
+[
+  {
+    "@context": "https://schema.org/",
+    "@type": "FastFoodRestaurant",
+    "@customType": null,
+    "identifier": "1012565",
+    "copyrightHolder": {
+      "de": "Zürich Tourismus www.zuerich.com",
+      "en": "Zurich Tourism www.zuerich.com",
+      "it": "Zürich Tourismo www.zuerich.com",
+      "fr": "Zürich Tourisme www.zuerich.com"
+    },
+    "license": "The content can be used by organizations and businesses for editorial purposes insofar as tourism in the Zurich region is clearly promoted. Other uses of the content are prohibited.",
+    "tomasBookingId": null,
+    "category": {
+      "Gastronomy": {
+        "swissId": ""
+      },
+      "Restaurants": {
+        "swissId": ""
+      }
+    },
+    "name": {
+      "de": "Restaurant Pantanal – Zoo Zürich",
+      "en": "Restaurant Pantanal – Zoo Zürich",
+      "fr": "Restaurant Pantanal – Zoo de Zurich",
+      "it": "Ristorante Pantanal – Zoo di Zurigo"
+    },
+    "disambiguatingDescription": {
+      "de": "Perfekte Pause beim Zoobesuch: Im Restaurant Pantanal geniessen Gäste vielfältige Küche und viel Platz zum Spielen und Entspannen.",
+      "en": "The perfect place to take a break during a visit to the zoo: At Restaurant Pantanal, guests can enjoy a varied menu with plenty of space for playing and relaxing",
+      "fr": "Une pause idéale lors d’une visite au zoo : le restaurant Pantanal propose une cuisine variée et beaucoup d’espace pour jouer et se détendre.",
+      "it": "Una pausa perfetta quando si visita lo zoo: al ristorante Pantanal, gli ospiti trovano una cucina variegata e tanto spazio per giocare e rilassarsi."
+    },
+    "description": {
+      "de": "<p>Dunkles Holz, schwere M&ouml;bel, grosser Chemin&eacute;e: Die Einrichtung im Restaurant Pantanal erinnert an eine brasilianische Churrascaria. Im Selbstbedieungsbereich w&auml;hlen Hungrige zwischen Klassikern wie Z&uuml;rcher Geschnetzeltem, Pommes und Pasta &ndash; oder internationalen Spezialit&auml;ten wie Green Curry, Chili con Carne und Couscous mit Erdnuss-H&auml;hnchen. Das Buffet lockt ausserdem mit frischen Salaten, Sandwiches oder Kuchen.&nbsp;<p>Drinnen gibt es eine Spielecke f&uuml;r die kleinen G&auml;ste, bei sch&ouml;nem Wetter geniessen die Eltern die Sitzpl&auml;tze im Freien, w&auml;hrend die Kinder auf dem grossen Spielplatz toben.</p><p>F&uuml;r einen Besuch im Restaurant Pantanal ist ein g&uuml;ltiges Eintrittsticket f&uuml;r den Zoo Z&uuml;rich erforderlich.</p></p>",
+      "en": "<p>Dark wood, heavy furniture, and a big fireplace: The decor at Restaurant Pantanal is reminiscent of a Brazilian Churrascaria. In the self-service area, hungry visitors can choose between classic dishes such as Z&uuml;rcher Geschnetzeltes, chips, and pasta &ndash; or international specialties such as Thai green curry, chilli con carne, and couscous with peanut chicken. In addition, the tempting buffet offers fresh salads, sandwiches, and cakes.<p>Inside, there&rsquo;s a kids&rsquo; corner for the youngest guests, and in fine weather adults can take advantage of the al fresco seating while children let off steam in the big playground.</p><p>A valid ticket for Zoo Zurich is required in order to visit Restaurant Pantanal.</p></p>",
+      "fr": "<p>Mobilier en bois fonc&eacute;, meubles massifs, grande chemin&eacute;e&nbsp;: la d&eacute;coration du restaurant Pantanal rappelle celle d&rsquo;une churrascaria br&eacute;silienne. Dans la zone de self-service, le choix est vaste et va des classiques tels que le Z&uuml;rcher Geschnetzeltes (&eacute;minc&eacute; de veau &agrave; la zurichoise), les frites ou les p&acirc;tes aux sp&eacute;cialit&eacute;s internationales comme le curry vert, le chili con carne ou le couscous au poulet et aux cacahu&egrave;tes. On y trouve &eacute;galement des salades fra&icirc;ches, des sandwichs et des g&acirc;teaux.&nbsp;<p>&Agrave; l&rsquo;int&eacute;rieur, un coin jeux est &agrave; la disposition des petits, et par beau temps, les parents peuvent profiter des tables en terrasse pendant que les enfants s&rsquo;amusent sur la grande aire de jeux.&nbsp;</p><p>Pour acc&eacute;der au restaurant Pantanal, un billet d&rsquo;entr&eacute;e valide pour le Zoo de Zurich est n&eacute;cessaire.</p></p>",
+      "it": "<p>Legno scuro, mobili pesanti, grande camino: l&rsquo;arredamento del ristorante Pantanal ricorda una churrascaria brasiliana. Nell&rsquo;area self-service, i clienti possono scegliere tra classici come spezzatino alla zurighese, patatine fritte o pasta e specialit&agrave; internazionali quali green curry, chili con carne e couscous con pollo alle arachidi. Senza contare che il buffet attira con insalate fresche, sandwich e torte.&nbsp;<p>All&rsquo;interno si trova un angolo giochi dedicato ai pi&ugrave; piccoli. Quando il tempo &egrave; bello, i genitori si godono i tavoli all&rsquo;aperto, mentre i bambini si divertono nel grande parco giochi.</p><p>Per andare al ristorante Pantanal serve un biglietto d&rsquo;ingresso valido per lo Zoo di Zurigo.</p></p>"
+    },
+    "titleTeaser": {
+      "de": "Restaurant Pantanal",
+      "en": "Restaurant Pantanal",
+      "fr": "Restaurant Pantanal",
+      "it": "Ristorante Pantanal"
+    },
+    "textTeaser": {
+      "de": "Die Einkehrmöglichkeit beim Zoobesuch: Im Restaurant Pantanal geniessen Gäste vielfältige Küche.",
+      "en": "The ideal pit stop for zoo visitors: At Restaurant Pantanal, guests can enjoy a varied menu.",
+      "fr": "Une pause gourmande lors de votre visite au zoo : le restaurant Pantanal propose une cuisine variée.",
+      "it": "Per una pausa quando si visita lo zoo: al ristorante Pantanal gli ospiti assaporano una cucina variegata."
+    },
+    "detailedInformation": {
+      "de": [
+        "Selbstbedienungsrestaurant",
+        "Im Zoo Zürich (Eintrittsticket erforderlich)",
+        "Spielecke, Spielplatz und Kinder-Menüs"
+      ],
+      "en": [
+        "Self-service restaurant",
+        "At Zoo Zurich ",
+        "Kids’ corner, playground, and children’s menus"
+      ],
+      "fr": [
+        "Restaurant self-service",
+        "Au Zoo de Zurich",
+        "Coin jeux intérieur, aire de jeux et menus enfants"
+      ],
+      "it": [
+        "Ristorante self-service",
+        "Allo zoo di Zurigo",
+        "Angolo giochi, parco giochi e menù per bambini"
+      ]
+    },
+    "zurichCardDescription": null,
+    "zurichCard": false,
+    "osm_id": "",
+    "image": {
+      "url": "https://media.zuerich.com/image/727218228053/image_721apks3k97v91sc9h8obe0q7s/-FJPG",
+      "caption": {
+        "de": null,
+        "en": null,
+        "fr": null,
+        "it": null
+      }
+    },
+    "price": {
+      "de": null,
+      "en": null,
+      "fr": null,
+      "it": null
+    },
+    "photo": [
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_1sli4krppp6lff0ok0kolo3357/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_p9b2g8djct6e386586ao2l3a5m/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_4ugvmvp4893bhcn9dpho03jc4v/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_dfhgbjnmal71lfr3k619ejkl55/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      }
+    ],
+    "dateModified": "2026-04-14T14:11",
+    "opens": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "openingHours": [
+      "Mo,Tu,We,Th,Fr,Sa,Su 09:00:00-18:00:00"
+    ],
+    "openingHoursSpecification": null,
+    "specialOpeningHoursSpecification": {
+      "de": null,
+      "en": null,
+      "fr": null,
+      "it": null
+    },
+    "address": {
+      "addressCountry": "CH",
+      "addressLocality": "Zürich",
+      "postalCode": "8044",
+      "streetAddress": "Zürichbergstrasse 219",
+      "telephone": "+41 44 254 25 00",
+      "email": "restaurant.event@zoo.ch",
+      "url": "https://www.zoo.ch/de/essen-trinken/restaurant-pantanal"
+    },
+    "geoCoordinates": {
+      "latitude": 47.384267,
+      "longitude": 8.573932
+    },
+    "place": []
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "Restaurant",
+    "@customType": null,
+    "identifier": "1012563",
+    "copyrightHolder": {
+      "de": "Zürich Tourismus www.zuerich.com",
+      "en": "Zurich Tourism www.zuerich.com",
+      "it": "Zürich Tourismo www.zuerich.com",
+      "fr": "Zürich Tourisme www.zuerich.com"
+    },
+    "license": "The content can be used by organizations and businesses for editorial purposes insofar as tourism in the Zurich region is clearly promoted. Other uses of the content are prohibited.",
+    "tomasBookingId": null,
+    "category": {
+      "Gastronomy": {
+        "swissId": ""
+      },
+      "Restaurants": {
+        "swissId": ""
+      }
+    },
+    "name": {
+      "de": "Restaurant Seegarten",
+      "en": "Restaurant Seegarten",
+      "fr": "Restaurant Seegarten",
+      "it": "Ristorante Seegarten"
+    },
+    "disambiguatingDescription": {
+      "de": "Im Schatten von Kastanienbäumen geniessen die Gäste erfrischende Drinks und feine, unkomplizierte Gerichte direkt am Zürichsee.",
+      "en": "Here, guests can enjoy refreshing drinks and simple but refined dishes under the shade of the chestnut trees by Lake Zurich.",
+      "fr": "À l’ombre des châtaigniers, les hôtes peuvent déguster des boissons rafraîchissantes et des plats délicieux et simples au bord du lac de Zurich.",
+      "it": "All’ombra di castagni, gli ospiti sorseggiano drink rinfrescanti e assaporano piatti semplici direttamente sulle rive del Lago di Zurigo."
+    },
+    "description": {
+      "de": "<p>Wer bei Sonnenschein einen Platz am Wasser sucht, ist hier genau richtig: Das Restaurant Seegarten geh&ouml;rt zum Boutiquehotel Sonne in K&uuml;snacht und lockt bei warmen Temperaturen mit k&uuml;hlen Drinks, hausgemachter Limonade und einer kleinen Auswahl an warmen Gerichten. Ob Flammkuchen, Backhendl oder Fischknusperli &ndash; die kleine Pause am See schmeckt hier besonders gut. An heissen Tagen sorgt ein Glac&eacute;stand f&uuml;r s&uuml;sse Abk&uuml;hlung. Kinder freuen sich &uuml;ber ein eigenes Men&uuml; und einen Spielplatz direkt vor Ort.</p>",
+      "en": "<p>This is the perfect place for anyone looking for somewhere to sit by the water in the sunshine. Restaurant Seegarten is part of the Sonne, a boutique hotel in K&uuml;snacht, and is a very inviting venue on hot days thanks to the chilled drinks, homemade lemonade, and&nbsp; small selection of hot dishes on offer here. With flammkuchen, fried breaded chicken, and battered fish bites on the menu, a quick pit stop by the lake has never tasted so good. On hot days, an ice cream stall provides a sweet way to cool down. Children will love the kids&rsquo; menu and the onsite playground.</p>",
+      "fr": "<p>Si vous cherchez une place au bord de l&rsquo;eau par une journ&eacute;e ensoleill&eacute;e, vous &ecirc;tes ici au bon endroit&nbsp;: le restaurant Seegarten fait partie de l&rsquo;h&ocirc;tel-boutique Sonne &agrave; K&uuml;snacht et, quand il fait chaud, il vous invite &agrave; venir d&eacute;guster des boissons fra&icirc;ches, de la limonade maison et une petite s&eacute;lection de plats chauds. Qu&rsquo;il s&rsquo;agisse de tarte flamb&eacute;e, de poulet frit ou de beignets de poisson, cette petite pause au bord du lac est particuli&egrave;rement savoureuse. Lors des journ&eacute;es chaudes, un stand de glaces permet de se rafra&icirc;chir. Les enfants appr&eacute;cient le menu qui leur est sp&eacute;cialement d&eacute;di&eacute; ainsi que l&rsquo;aire de jeux situ&eacute;e juste &agrave; c&ocirc;t&eacute;.</p>",
+      "it": "<p>Chi cerca un posticino in riva all&rsquo;acqua quando fa bello &egrave; nel posto giusto: il ristorante Seegarten fa parte del boutique hotel Sonne di K&uuml;snacht e, quando le temperature si alzano, attira i suoi clienti con drink rinfrescanti, limonate fatte in casa e una piccola selezione di piatti caldi. Che si tratti di focacce, pollo fritto o crocchette di pesce, qui una breve pausa in riva al lago &egrave; particolarmente gustosa. Nelle giornate pi&ugrave; calde, un chiosco di gelati dona un dolce refrigerio. I bambini hanno a disposizione un men&ugrave; dedicato e un parco giochi.</p>"
+    },
+    "titleTeaser": {
+      "de": "Restaurant Seegarten",
+      "en": "Restaurant Seegarten",
+      "fr": "Restaurant Seegarten",
+      "it": "Ristorante Seegarten"
+    },
+    "textTeaser": {
+      "de": "Im Restaurant Seegarten geniessen Gäste erfrischende Drinks und feine Gerichte direkt am Zürichsee.",
+      "en": "At Restaurant Seegarten, guests can enjoy refreshing drinks and refined dishes right by Lake Zurich.",
+      "fr": "Le restaurant Seegarten propose boissons rafraîchissantes et plats raffinés au bord du lac de Zurich.",
+      "it": "Al ristorante Seegarten, gli ospiti sorseggiano drink rinfrescanti e assaporano piatti deliziosi in riva al Lago di Zurigo."
+    },
+    "detailedInformation": {
+      "de": [
+        "Terrasse direkt am Zürichsee",
+        "Kühle Drinks, Glacé oder warme Speisen",
+        "Kindermenü und Spielplatz"
+      ],
+      "en": [
+        "Terrace right by Lake Zurich",
+        "Chilled drinks, ice cream, or hot food",
+        "Children’s menu and playground"
+      ],
+      "fr": [
+        "Terrasse au bord du lac de Zurich",
+        "Boissons fraîches, glaces ou plats chauds",
+        "Menu enfant et aire de jeux"
+      ],
+      "it": [
+        "Terrazza in riva al Lago di Zurigo",
+        "Drink rinfrescanti, gelati o piatti caldi",
+        "Menù per bambini e parco giochi"
+      ]
+    },
+    "zurichCardDescription": null,
+    "zurichCard": false,
+    "osm_id": "",
+    "image": {
+      "url": "https://media.zuerich.com/image/727218228053/image_1u44flhblp3edahi6im48alm2f/-FJPG",
+      "caption": {
+        "de": null,
+        "en": null,
+        "fr": null,
+        "it": null
+      }
+    },
+    "price": {
+      "de": null,
+      "en": null,
+      "fr": null,
+      "it": null
+    },
+    "photo": [
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_ep775rbd6t3t364qkllq7glk3j/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_68mpdjbuel7kr9icmnn63vop1h/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_m9sdmerj9p0qdedn7rar23r63n/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_s69to0rj2p5l1civ6hqnr0443h/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      }
+    ],
+    "dateModified": "2026-03-30T14:59",
+    "opens": [],
+    "openingHours": "",
+    "openingHoursSpecification": null,
+    "specialOpeningHoursSpecification": {
+      "de": "<p>Die &Ouml;ffnungszeiten variieren wetterbedingt. Details finden Sie <a href=\"https://sonne.ch/restaurants-und-bar/restaurant-seegarten/\">hier</a></p>",
+      "en": "<p>The restaurant&rsquo;s opening hours vary depending on the weather. More details are available <a href=\"https://sonne.ch/en/restaurants-bar/seegarten-restaurant/\">here</a></p>",
+      "fr": "<p>Les horaires d&rsquo;ouverture varient en fonction de la m&eacute;t&eacute;o. Vous trouverez plus de d&eacute;tails <a href=\"https://sonne.ch/fr/restaurants-et-bar/restaurant-seegarten/\">ici</a></p>",
+      "it": "<p>Gli orari di apertura variano in base al tempo.&nbsp;Trovi maggiori informazioni <a href=\"https://sonne.ch/en/restaurants-bar/seegarten-restaurant/\">qui</a></p>"
+    },
+    "address": {
+      "addressCountry": "CH",
+      "addressLocality": "Küsnacht  ",
+      "postalCode": "8700",
+      "streetAddress": "Seestrasse 120",
+      "telephone": "+41 44 914 18 18",
+      "email": "home@sonne.ch",
+      "url": "https://sonne.ch/restaurants-und-bar/restaurant-seegarten/"
+    },
+    "geoCoordinates": {
+      "latitude": 47.319225,
+      "longitude": 8.578865
+    },
+    "place": []
+  }
+]

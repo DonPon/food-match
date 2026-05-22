@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="search-box">
+    <form action="{% url 'match:search' %}" method="get" class="search-input-group">
+        <input type="text" name="q" placeholder="Describe what you're looking for (e.g., 'A cozy Italian place with urban vibes')" value="{{ query }}">
+        <button type="submit" class="btn-search">Search AI</button>
+    </form>
+
+    <div class="tag-cloud">
+        {% for common_tag in common_tags %}
+            <a href="{% url 'match:search' %}?tag={{ common_tag }}" class="filter-tag {% if tag == common_tag %}active{% endif %}">
+                {{ common_tag }}
+            </a>
+        {% endfor %}
+    </div>
+</div>
+
+<div class="search-results">
+    {% if query or tag %}
+        <h3 style="margin-bottom: 1.5rem;">
+            {% if tag %}
+                Results for "{{ tag }}"
+            {% else %}
+                AI Search Results
+            {% endif %}
+        </h3>
+        
+        <div class="rec-list">
+            {% for res in results %}
+                <div class="mini-card"
+                     hx-get="{% url 'match:details' res.identifier %}"
+                     hx-target="#modal-content"
+                     hx-on::after-request="document.getElementById('modal-container').classList.add('active')">
+                    <img src="{{ res.image.url }}" alt="{{ res.name.en }}">
+                    <div class="mini-info">
+                        <h4>{{ res.name.en|default:res.name.de }}</h4>
+                        <p>{{ res.ai_classification.summary_short }}</p>
+                        <div class="vibe-tags" style="margin-top: 0.5rem; margin-bottom: 0;">
+                            {% for v in res.ai_classification.vibes|slice:":5" %}
+                                <span class="vibe-tag">{{ v }}</span>
+                            {% endfor %}
+                        </div>
+                    </div>
+                </div>
+            {% empty %}
+                <p>No restaurants found matching your criteria.</p>
+            {% endfor %}
+        </div>
+    {% endif %}
+</div>
+{% endblock %}

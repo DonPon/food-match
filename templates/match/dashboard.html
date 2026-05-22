@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="dashboard-grid">
+    <section class="dashboard-section">
+        <h3 class="section-title">Suggested For You</h3>
+        <div class="rec-list">
+            {% for rec in recommendations %}
+                <div class="mini-card"
+                     hx-get="{% url 'match:details' rec.identifier %}"
+                     hx-target="#modal-content"
+                     hx-on::after-request="document.getElementById('modal-container').classList.add('active')">
+                    <img src="{{ rec.image.url }}" alt="{{ rec.name.en }}">
+                    <div class="mini-info">
+                        <h4>{{ rec.name.en|default:rec.name.de }}</h4>
+                        <p>{{ rec.ai_classification.summary_short }}</p>
+                        <div class="vibe-tags" style="margin-top: 0.5rem; margin-bottom: 0;">
+                            {% for vibe in rec.ai_classification.vibes|slice:":3" %}
+                                <span class="vibe-tag">{{ vibe }}</span>
+                            {% endfor %}
+                        </div>
+                    </div>
+                </div>
+            {% empty %}
+                <p>Like some restaurants to get personalized recommendations!</p>
+            {% endfor %}
+        </div>
+    </section>
+
+    <section class="dashboard-section">
+        <h3 class="section-title">Your Favorites</h3>
+        <div class="fav-list">
+            {% for fav in favorites %}
+                <div class="mini-card"
+                     hx-get="{% url 'match:details' fav.identifier %}"
+                     hx-target="#modal-content"
+                     hx-on::after-request="document.getElementById('modal-container').classList.add('active')">
+                    <img src="{{ fav.image.url }}" alt="{{ fav.name.en }}">
+                    <div class="mini-info">
+                        <h4>{{ fav.name.en|default:fav.name.de }}</h4>
+                        <p>{{ fav.address.streetAddress }}</p>
+                    </div>
+                </div>
+            {% empty %}
+                <p>You haven't liked any restaurants yet.</p>
+            {% endfor %}
+        </div>
+    </section>
+</div>
+{% endblock %}

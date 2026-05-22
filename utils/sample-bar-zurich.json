@@ -1,0 +1,385 @@
+[
+  {
+    "@context": "https://schema.org/",
+    "@type": "BarOrPub",
+    "@customType": null,
+    "identifier": "1012539",
+    "copyrightHolder": {
+      "de": "Zürich Tourismus www.zuerich.com",
+      "en": "Zurich Tourism www.zuerich.com",
+      "it": "Zürich Tourismo www.zuerich.com",
+      "fr": "Zürich Tourisme www.zuerich.com"
+    },
+    "license": "The content can be used by organizations and businesses for editorial purposes insofar as tourism in the Zurich region is clearly promoted. Other uses of the content are prohibited.",
+    "tomasBookingId": null,
+    "category": {
+      "Gastronomy": {
+        "swissId": ""
+      },
+      "Nightlife": {
+        "swissId": ""
+      },
+      "Bars & Lounges": {
+        "swissId": ""
+      },
+      "Restaurant & Bar": {
+        "swissId": ""
+      },
+      "After-work": {
+        "swissId": ""
+      },
+      "Cocktail Bar": {
+        "swissId": ""
+      },
+      "Wine Bar": {
+        "swissId": ""
+      }
+    },
+    "name": {
+      "de": "Ora Bar",
+      "en": "Ora Bar",
+      "fr": "Ora Bar",
+      "it": "Ora Bar"
+    },
+    "disambiguatingDescription": {
+      "de": "Exzellente Drinks und «Small Bites»: Nur wenige Schritte vom Central entfernt beschert die Ora Bar Gästen einen gelungenen Abend.",
+      "en": "Excellent drinks and small plates: Just a few steps from Central, Ora Bar promises guests a brilliant evening.",
+      "fr": "Excellentes boissons et petites bouchées : à quelques pas de la gare centrale, l’Ora Bar garantit à sa clientèle une soirée réussie.",
+      "it": "Drink eccellenti e “small bites”: a pochi passi da Central, l’Ora Bar garantisce ai suoi ospiti serate davvero piacevoli."
+    },
+    "description": {
+      "de": "<p>Direkt um die Ecke von Limmatquai, Central und Altstadt lockt die Ora Bar mit &laquo;Wine&raquo;, &laquo;Drinks&raquo;, &laquo;Tunes&raquo; und &laquo;Food&raquo;. In locker-schlichtem Ambiente geniessen G&auml;ste klassische Drinks mit raffinierten Twists, erlesene Weine und eine abwechslungsreiche Auswahl alkoholfreier Optionen.<p>Wer zu den Drinks auch etwas Feines essen m&ouml;chte, ist in der Ora Bar goldrichtig: Batatas Bravas, Rindstatar, ger&ouml;stete Oliven oder Shokupan Toast mit R&auml;ucherschinken &ndash; nicht ohne Grund f&uuml;llen sich die Bartische schnell mit unterschiedlichen Tellern.</p><p>Brot, Charcuterie und K&auml;se stammen von lokalen Produzent:innen, die Weinkarte ist bewusst kuratiert und harmonisch auf die Speisen abgestimmt. Was mit ein paar Drinks beginnt, wird in der Ora Bar zu einem abendf&uuml;llenden Erlebnis aus Kulinarik, Musik und Geselligkeit.</p></p>",
+      "en": "<p>Right around the corner from Limmatquai, Central, and the Old Town, Ora Bar offers wine, drinks, tunes, and food. Guests can enjoy classic drinks with elegant twists, selected wines, and a varied range of non-alcoholic options in a relaxed and unpretentious setting.<p>Those who want to eat some delicious food with their drinks are in the right place at Ora Bar: Patatas bravas, steak tartare, roasted olives, or shokupan toast with smoked ham&nbsp;&ndash; there&rsquo;s a reason the bar&rsquo;s tables quickly get covered in various different plates.</p><p>Bread, charcuterie, and cheese are sourced from local producers, while the wine menu is carefully curated and paired with the dishes. At Ora Bar, what starts with a few drinks turns into a whole evening of food, music, and great company.</p></p>",
+      "fr": "<p>Tout pr&egrave;s du Limmatquai, de la place &laquo;&nbsp;Central&nbsp;&raquo; et de la vieille ville, l&rsquo;Ora Bar s&eacute;duit avec sa formule &laquo;&nbsp;Wine, drinks, tunes and food&nbsp;&raquo;. Dans une ambiance d&eacute;contract&eacute;e et simple, on peut y d&eacute;guster des boissons classiques revisit&eacute;es, des vins s&eacute;lectionn&eacute;s et une grande vari&eacute;t&eacute; de boissons sans alcool.<p>L&rsquo;Ora Bar propose &eacute;galement de d&eacute;licieux en-cas pour accompagner les boissons&nbsp;: batatas bravas, tartare de b&oelig;uf, olives grill&eacute;es ou toast shokupan au jambon fum&eacute; &ndash; pas &eacute;tonnant que les tables du bar se remplissent rapidement de plats vari&eacute;s.</p><p>Le pain, la charcuterie et le fromage proviennent de la production locale, la carte des vins est soigneusement s&eacute;lectionn&eacute;e et harmonieusement assortie aux plats. Une soir&eacute;e qui commence par quelques verres se transforme &agrave; l&rsquo;Ora Bar en une exp&eacute;rience culinaire, musicale et conviviale qui dure toute la nuit.</p></p>",
+      "it": "<p>Direttamente all&rsquo;angolo tra Limmatquai, Central e centro storico, l&rsquo;Ora Bar attira i suoi ospiti con vino, drink, musica e buon cibo. In un ambiente disinvolto e sobrio, i clienti sorseggiano drink classici dal tocco raffinato, vini ricercati e una variegata selezione di alternative analcoliche.<p>Chi desidera accompagnare i drink con qualcosa di delizioso da mangiare &egrave; nel posto giusto. Tra patatas bravas, tartare di manzo, olive fritte o toast shokupan con prosciutto affumicato, non &egrave; un caso che i tavoli si riempiano presto di piatti di ogni genere.</p><p>Pane, affettati e formaggi provengono da produttori locali, la carta del vino &egrave; molto curata e abbinata alla perfezione alle pietanze. All&rsquo;Ora Bar, ci&ograve; che inizia con qualche drink diventa un&rsquo;esperienza all&rsquo;insegna di cibo, musica e convivialit&agrave;.</p></p>"
+    },
+    "titleTeaser": {
+      "de": "Ora Bar",
+      "en": "Ora Bar",
+      "fr": "Ora Bar",
+      "it": "Ora Bar"
+    },
+    "textTeaser": {
+      "de": "Direkt beim Central überzeugt die Ora Bar mit kreativen Drinks, «Small Bites» und urbanem Ambiente.",
+      "en": "Located right by Central, Ora Bar offers creative drinks, small plates, and an urban ambiance.",
+      "fr": "Sur la place « Central », l’Ora Bar propose boissons créatives, en-cas raffinés et ambiance urbaine.",
+      "it": "A Central, l’Ora Bar convince con drink creativi, “small bites” e atmosfera urbana."
+    },
+    "detailedInformation": {
+      "de": [
+        "Direkt beim Central",
+        "Drinks und Kulinarik",
+        "Urbane Atmosphäre"
+      ],
+      "en": [
+        "Right by Central",
+        "Drinks and food",
+        "Urban atmosphere"
+      ],
+      "fr": [
+        "Directement sur la place « Central »",
+        "Boissons et délices culinaires",
+        "Ambiance urbaine"
+      ],
+      "it": [
+        "A Central",
+        "Drink e cibo",
+        "Atmosfera urbana"
+      ]
+    },
+    "zurichCardDescription": null,
+    "zurichCard": false,
+    "osm_id": "",
+    "image": {
+      "url": "https://media.zuerich.com/image/727218228053/image_if9dju9e4t6gjfcveefg9kba01/-FJPG",
+      "caption": {
+        "de": null,
+        "en": null,
+        "fr": null,
+        "it": null
+      }
+    },
+    "price": {
+      "de": null,
+      "en": null,
+      "fr": null,
+      "it": null
+    },
+    "photo": [
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_5f6lm3mb4t55b7v4ae5kda6l51/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_0asbc87cgp64b1qug2frttsj43/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_ri24nt4kh5053aoeofd5id6e40/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_84fsc8f9d54gn4qt1psl4ak83h/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_lsd91juq0t5pffc6f899rpd15k/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_v6p31hiq995ql4p5620r44rn2j/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_s3rj6grnmh7rb7c4dubkliks6t/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      }
+    ],
+    "dateModified": "2026-03-23T16:14",
+    "opens": [
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "openingHours": "",
+    "openingHoursSpecification": null,
+    "specialOpeningHoursSpecification": {
+      "de": "<p>Dienstag bis Samstag 17.00 Uhr &ndash; sp&auml;t</p>",
+      "en": "<p>Tuesday to Saturday 5.00pm &ndash; late</p>",
+      "fr": "<p>Tuesday to Saturday 5.00pm &ndash; late</p>",
+      "it": "<p>Tuesday to Saturday 5.00pm &ndash; late</p>"
+    },
+    "address": {
+      "addressCountry": "CH",
+      "addressLocality": "Zürich",
+      "postalCode": "8001",
+      "streetAddress": "Zähringerstrasse 38",
+      "telephone": "+41 44 250 59 91",
+      "email": "hello@ora-bar.ch",
+      "url": "https://www.ora-bar.ch/"
+    },
+    "geoCoordinates": {
+      "latitude": 47.376015,
+      "longitude": 8.544695
+    },
+    "place": []
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "Restaurant",
+    "@customType": null,
+    "identifier": "1012524",
+    "copyrightHolder": {
+      "de": "Zürich Tourismus www.zuerich.com",
+      "en": "Zurich Tourism www.zuerich.com",
+      "it": "Zürich Tourismo www.zuerich.com",
+      "fr": "Zürich Tourisme www.zuerich.com"
+    },
+    "license": "The content can be used by organizations and businesses for editorial purposes insofar as tourism in the Zurich region is clearly promoted. Other uses of the content are prohibited.",
+    "tomasBookingId": null,
+    "category": {
+      "Gastronomy": {
+        "swissId": ""
+      },
+      "Restaurants": {
+        "swissId": ""
+      },
+      "Cuisine": {
+        "swissId": ""
+      },
+      "Bars & Lounges": {
+        "swissId": ""
+      }
+    },
+    "name": {
+      "de": "Bar und Restaurant Europe",
+      "en": "Bar and Restaurant Europe",
+      "fr": "Bar & Restaurant Europe",
+      "it": "Bar e Ristorante Europe"
+    },
+    "disambiguatingDescription": {
+      "de": "Wenige Schritte von Opernhaus und Zürichsee entfernt, serviert das Restaurant Europe Köstlichkeiten aus der europäischen Küche.",
+      "en": "Just steps from the Opera House and Lake Zurich, Restaurant Europe serves delicious dishes inspired by European cuisine.",
+      "fr": "À deux pas de l'Opéra et du lac de Zurich, le Restaurant Europe vous invite à déguster des plats savoureux inspirés de la cuisine européenne.",
+      "it": "A pochi passi dall’Opera e dal Lago di Zurigo, il Ristorante Europe propone prelibatezze ispirate alla cucina europea."
+    },
+    "description": {
+      "de": "<p>Inspiriert von Einfl&uuml;ssen aus ganz Europa tischt das Restaurant im Z&uuml;rcher Seefeld kulinarische Klassiker &ndash; von Risotto &uuml;ber Tartar bis hin zu Moules Frites &ndash; in bester Qualit&auml;t auf.&nbsp;<p>Die Speisekarte reflektiert das Konzept des Lokals: Reduktion auf das Wesentliche, hochwertige saisonale Produkte und echtes Koch-Handwerk. Auch die Weine sind sorgf&auml;ltig ausgew&auml;hlt und werden glasweise ausgeschenkt.&nbsp;</p><p>Dieses Erfolgsrezept zusammen mit dem eleganten und zugleich entspannten Ambiente sorgen daf&uuml;r, dass jeder Gast sich hier wohlf&uuml;hlt.&nbsp;</p></p>",
+      "en": "<p>Drawing inspiration from flavors across Europe, this restaurant in Zurich&rsquo;s Seefeld district serves up culinary classics &ndash; from risotto and tartare to moules frites &ndash; to the highest standard.<p>The menu reflects the restaurant&rsquo;s concept: a focus on the essentials, high-quality seasonal ingredients, and authentic culinary craftsmanship. The carefully selected wines are offered by the glass.</p><p>This combination of cuisine, concept, and the elegant yet relaxed atmosphere ensures every guest enjoys a complete dining experience.</p></p>",
+      "fr": "<p>Inspir&eacute; par des saveurs venues de toute l'Europe, le restaurant du quartier de Seefeld &agrave; Zurich propose des classiques de la cuisine &ndash; risotto, tartare, moules-frites &ndash; pr&eacute;par&eacute;s avec le plus grand soin.<p>La carte refl&egrave;te le concept du restaurant : une approche centr&eacute;e sur l'essentiel, des produits de saison de qualit&eacute; et un savoir-faire culinaire authentique. Les vins, soigneusement s&eacute;lectionn&eacute;s, sont propos&eacute;s au verre.</p><p>Cette combinaison de cuisine, de concept et d'une atmosph&egrave;re &agrave; la fois &eacute;l&eacute;gante et d&eacute;tendue garantit &agrave; chaque convive une exp&eacute;rience gastronomique compl&egrave;te.</p></p>",
+      "it": "<p>Ispirato ai sapori di tutta Europa, il ristorante nel quartiere Seefeld di Zurigo offre i classici della cucina &ndash; dal risotto alla tartare, fino alle moules frites &ndash; con la massima cura.<p>Il men&ugrave; rispecchia il concetto del locale: riduzione all&rsquo;essenziale, ingredienti stagionali di alta qualit&agrave; e autentica maestria culinaria. I vini, accuratamente selezionati, sono disponibili anche al bicchiere.</p><p>Questa combinazione di cucina, concept e un'atmosfera elegante ma rilassata garantisce a ogni ospite un'esperienza gastronomica completa.</p></p>"
+    },
+    "titleTeaser": {
+      "de": "Bar und Restaurant Europe",
+      "en": "Bar and Restaurant Europe",
+      "fr": "Bar & Restaurant Europe",
+      "it": "Bar e Ristorante Europe"
+    },
+    "textTeaser": {
+      "de": "Europäische Klassiker und sorgfältig ausgewählte Weine im eleganten Zürcher Seefeld.",
+      "en": "European classics and curated wines in Zurich’s stylish Seefeld district.",
+      "fr": "Classiques européens et vins sélectionnés dans le quartier chic de Seefeld.",
+      "it": "Classici europei e vini selezionati nel raffinato quartiere Seefeld di Zurigo."
+    },
+    "detailedInformation": {
+      "de": [
+        "Zentrale Lage beim Opernhaus",
+        "Hervorragende Qualität",
+        "Europäische Küche"
+      ],
+      "en": [
+        "Central location near the Opera House",
+        "Highest culinary standard",
+        "European cuisine"
+      ],
+      "fr": [
+        "Emplacement central près de l’opéra",
+        "Qualité excellente",
+        "Cuisine européenne"
+      ],
+      "it": [
+        "Posizione centrale vicino all’Opera",
+        "Qualità eccellente",
+        "Cucina europea"
+      ]
+    },
+    "zurichCardDescription": null,
+    "zurichCard": false,
+    "osm_id": "",
+    "image": {
+      "url": "https://media.zuerich.com/image/727218228053/image_afjikb4oe17ed7f5ambr55mv56/-FJPG",
+      "caption": {
+        "de": null,
+        "en": null,
+        "fr": null,
+        "it": null
+      }
+    },
+    "price": {
+      "de": null,
+      "en": null,
+      "fr": null,
+      "it": null
+    },
+    "photo": [
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_4u206fu5bl5536dg6e498o9a66/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_us5tto3cld1nh9tuhrrevqnk57/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_5uc580odpp6gj2eofl19tttq5l/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_e5q68a4kmp5t13cf52mmv6lo4k/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      },
+      {
+        "url": "https://media.zuerich.com/image/727218228053/image_pf6sei9lb15kb1qk5p6v9oap6c/-FJPG",
+        "caption": {
+          "de": null,
+          "en": null,
+          "fr": null,
+          "it": null
+        }
+      }
+    ],
+    "dateModified": "2026-02-02T13:04",
+    "opens": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "openingHours": [
+      "Mo,Tu,We,Th,Fr 11:30:00-14:00:00",
+      "Mo,Tu,We,Th,Fr 17:30:00-23:00:00",
+      "Sa,Su 17:30:00-21:30:00"
+    ],
+    "openingHoursSpecification": null,
+    "specialOpeningHoursSpecification": {
+      "de": null,
+      "en": null,
+      "fr": null,
+      "it": null
+    },
+    "address": {
+      "addressCountry": "CH",
+      "addressLocality": "Zürich",
+      "postalCode": "8008",
+      "streetAddress": "Dufourstrasse 4",
+      "telephone": "+41 43 456 86 76",
+      "email": "office@europehotel.ch",
+      "url": "https://www.europehotel.ch/restaurant"
+    },
+    "geoCoordinates": {
+      "latitude": 47.364174,
+      "longitude": 8.547099
+    },
+    "place": []
+  }
+]

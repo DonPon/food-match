@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="feed-container" id="restaurant-feed">
+    {% if restaurant %}
+        {% include 'match/partials/restaurant_card.html' %}
+    {% else %}
+        <div class="no-more">
+            <h2>You've seen everything!</h2>
+            <p>Check your dashboard for recommendations.</p>
+        </div>
+    {% endif %}
+</div>
+{% endblock %}
