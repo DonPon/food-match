@@ -14,3 +14,7 @@ build/
 *.pyc
 *.pyo
 *.pyd
+*.md
+*.DS_Store
+.idea/
+.vscode/

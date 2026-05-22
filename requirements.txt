@@ -1,0 +1,10 @@
+django
+django-environ
+httpcore
+httpx
+idna
+ollama==0.6.2
+pydantic
+pydantic-core
+python-dotenv
+sqlparse
